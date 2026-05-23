@@ -1,0 +1,501 @@
+respondent_id,age,gender,suburb,primary_condition,gp_visits_last_year,has_regular_gp,satisfaction_score,bmi
+R1000,21,Male,Fairfield,Asthma,5.0,Yes,2.0,44.0
+R1001,49,Male,Mount Druitt,Mental Health,12.0,No,6.0,29.2
+R1002,31,Male,Merrylands,Obesity,1.0,,1.0,43.4
+R1003,29,Male,Westmead,Hypertension,10.0,No,5.0,19.4
+R1004,22,Male,Parramatta,Asthma,1.0,Yes,9.0,29.2
+R1005,51,Male,Liverpool,Obesity,6.0,,8.0,43.2
+R1006,82,Male,Merrylands,Not Recorded,7.0,No,6.0,29.85
+R1007,43,Male,Westmead,Obesity,6.0,Yes,2.0,39.9
+R1008,71,Male,Blacktown,Obesity,0.0,Yes,4.0,38.8
+R1009,53,Male,Auburn,Not Recorded,3.0,Yes,4.0,20.3
+R1010,18,Male,Campbelltown,Not Recorded,2.0,No,3.0,41.1
+R1011,38,Male,Penrith,Not Recorded,3.0,Yes,3.0,19.7
+R1012,61,Male,Mount Druitt,Obesity,6.0,No,9.0,29.1
+R1013,45,Male,Auburn,Diabetes,10.0,Yes,1.0,29.85
+R1014,61,Male,Fairfield,Not Recorded,7.0,,2.0,25.3
+R1015,66,Male,Penrith,Not Recorded,10.0,Yes,6.0,33.3
+R1016,51,Male,Merrylands,Mental Health,12.0,,9.0,22.2
+R1017,51,Male,Fairfield,Not Recorded,7.0,No,2.0,25.1
+R1018,76,Male,Merrylands,Hypertension,7.0,Yes,2.0,29.85
+R1019,66,Male,Blacktown,Asthma,8.0,Yes,9.0,35.4
+R1020,51,Male,Mount Druitt,Obesity,6.0,,6.0,25.1
+R1021,64,Male,Blacktown,Hypertension,7.0,No,6.0,26.7
+R1022,26,Male,Merrylands,Not Recorded,12.0,Yes,9.0,29.85
+R1023,51,Male,Merrylands,Not Recorded,12.0,Yes,6.0,29.85
+R1024,28,Male,Penrith,Not Recorded,6.0,,1.0,29.85
+R1025,30,Male,Liverpool,Not Recorded,2.0,Yes,6.0,32.5
+R1026,76,Male,Blacktown,Hypertension,9.0,Yes,5.0,28.3
+R1027,64,Male,Campbelltown,Asthma,8.0,Yes,2.0,35.7
+R1028,63,Male,Fairfield,Asthma,6.0,No,1.0,29.85
+R1029,52,Male,Merrylands,Hypertension,4.0,Yes,8.0,21.1
+R1030,27,Male,Mount Druitt,Hypertension,10.0,Yes,1.0,29.3
+R1031,39,Male,Blacktown,Mental Health,6.0,,5.0,16.6
+R1032,49,Male,Westmead,Mental Health,11.0,Yes,2.0,33.1
+R1033,66,Male,Liverpool,Not Recorded,11.0,Yes,3.0,29.85
+R1034,46,Male,Blacktown,Hypertension,5.0,Yes,3.0,20.2
+R1035,25,Male,Auburn,Hypertension,10.0,Yes,8.0,32.3
+R1036,22,Male,Campbelltown,Mental Health,9.0,Yes,6.0,18.0
+R1037,69,Male,Fairfield,Asthma,5.0,Yes,8.0,17.6
+R1038,45,Male,Merrylands,Not Recorded,1.0,Yes,7.0,32.1
+R1039,58,Male,Parramatta,Mental Health,5.0,Yes,3.0,29.1
+R1040,81,Male,Westmead,Diabetes,2.0,Yes,8.0,31.2
+R1041,76,Male,Campbelltown,Asthma,6.0,No,10.0,29.85
+R1042,35,Male,Westmead,Not Recorded,10.0,No,10.0,25.7
+R1043,51,Male,Campbelltown,Asthma,10.0,,3.0,43.2
+R1044,72,Male,Merrylands,Obesity,2.0,,9.0,29.85
+R1045,69,Male,Mount Druitt,Diabetes,2.0,No,8.0,45.0
+R1046,35,Male,Penrith,Not Recorded,1.0,Yes,9.0,29.85
+R1047,29,Male,Westmead,Mental Health,6.0,No,10.0,20.8
+R1048,32,Male,Fairfield,Not Recorded,11.0,No,10.0,37.7
+R1049,38,Male,Fairfield,Hypertension,12.0,No,4.0,43.5
+R1050,72,Male,Fairfield,Asthma,8.0,Yes,3.0,39.2
+R1051,67,Male,Penrith,Diabetes,5.0,Yes,9.0,24.3
+R1052,77,Male,Penrith,Mental Health,6.0,Yes,4.0,41.7
+R1053,19,Male,Parramatta,Not Recorded,3.0,No,6.0,25.2
+R1054,32,Male,Blacktown,Obesity,2.0,No,6.0,29.7
+R1055,52,Male,Penrith,Not Recorded,0.0,Yes,6.0,20.3
+R1056,61,Male,Campbelltown,Diabetes,3.0,Yes,4.0,39.0
+R1057,73,Male,Fairfield,Not Recorded,7.0,Yes,9.0,36.8
+R1058,18,Male,Merrylands,Mental Health,9.0,No,2.0,26.5
+R1059,51,Male,Liverpool,Mental Health,6.0,No,6.0,26.8
+R1060,40,Male,Parramatta,Diabetes,11.0,,10.0,25.6
+R1061,31,Male,Parramatta,Asthma,2.0,,8.0,39.5
+R1062,56,Male,Blacktown,Not Recorded,6.0,No,6.0,17.2
+R1063,82,Male,Merrylands,Mental Health,0.0,,6.0,17.4
+R1064,37,Male,Westmead,Asthma,6.0,,7.0,21.4
+R1065,38,Male,Fairfield,Mental Health,1.0,,7.0,39.8
+R1066,85,Male,Liverpool,Diabetes,10.0,Yes,10.0,20.8
+R1067,59,Male,Fairfield,Diabetes,5.0,Yes,5.0,39.0
+R1068,32,Male,Parramatta,Not Recorded,5.0,Yes,3.0,20.1
+R1069,57,Male,Campbelltown,Not Recorded,6.0,Yes,6.0,43.5
+R1070,48,Male,Parramatta,Obesity,5.0,Yes,2.0,31.4
+R1071,28,Male,Mount Druitt,Asthma,1.0,Yes,8.0,42.5
+R1072,51,Male,Blacktown,Asthma,3.0,Yes,8.0,19.9
+R1073,26,Male,Blacktown,Obesity,1.0,,6.0,36.6
+R1074,34,Male,Liverpool,Asthma,11.0,,3.0,30.8
+R1075,78,Male,Blacktown,Hypertension,7.0,Yes,10.0,39.3
+R1076,39,Male,Liverpool,Diabetes,6.0,No,8.0,38.3
+R1077,72,Male,Campbelltown,Not Recorded,10.0,Yes,9.0,41.5
+R1078,43,Male,Liverpool,Hypertension,2.0,No,1.0,31.0
+R1079,69,Male,Merrylands,Asthma,3.0,Yes,9.0,40.5
+R1080,65,Male,Merrylands,Mental Health,10.0,Yes,2.0,20.9
+R1081,84,Male,Campbelltown,Obesity,9.0,Yes,10.0,29.85
+R1082,49,Male,Parramatta,Not Recorded,12.0,Yes,4.0,28.1
+R1083,61,Male,Parramatta,Obesity,10.0,Yes,7.0,18.1
+R1084,51,Male,Parramatta,Not Recorded,3.0,Yes,6.0,25.3
+R1085,46,Male,Westmead,Hypertension,8.0,Yes,4.0,23.8
+R1086,51,Male,Auburn,Diabetes,6.0,Yes,3.0,43.1
+R1087,25,Male,Westmead,Hypertension,8.0,No,5.0,18.6
+R1088,22,Male,Mount Druitt,Hypertension,5.0,Yes,6.0,41.6
+R1089,27,Male,Fairfield,Diabetes,6.0,No,6.0,26.6
+R1090,53,Male,Mount Druitt,Not Recorded,5.0,Yes,7.0,38.2
+R1091,45,Male,Merrylands,Mental Health,1.0,No,7.0,44.6
+R1092,78,Male,Liverpool,Hypertension,8.0,No,1.0,29.85
+R1093,78,Male,Westmead,Mental Health,9.0,Yes,10.0,27.4
+R1094,42,Male,Campbelltown,Asthma,8.0,Yes,10.0,39.7
+R1095,51,Male,Westmead,Diabetes,9.0,Yes,1.0,23.7
+R1096,63,Male,Campbelltown,Obesity,6.0,No,10.0,27.0
+R1097,77,Male,Auburn,Not Recorded,1.0,No,6.0,20.4
+R1098,24,Male,Auburn,Mental Health,11.0,,3.0,32.3
+R1099,30,Male,Fairfield,Asthma,7.0,Yes,6.0,41.2
+R1100,51,Male,Merrylands,Hypertension,4.0,Yes,5.0,36.4
+R1101,31,Male,Fairfield,Asthma,12.0,,2.0,31.8
+R1102,42,Male,Mount Druitt,Hypertension,4.0,,8.0,37.7
+R1103,35,Male,Auburn,Mental Health,8.0,,2.0,33.0
+R1104,53,Male,Auburn,Not Recorded,3.0,,2.0,36.8
+R1105,27,Male,Blacktown,Hypertension,6.0,Yes,3.0,43.1
+R1106,30,Male,Fairfield,Hypertension,4.0,Yes,1.0,18.6
+R1107,51,Male,Campbelltown,Obesity,0.0,No,3.0,17.1
+R1108,29,Male,Mount Druitt,Hypertension,4.0,Yes,6.0,19.1
+R1109,48,Male,Westmead,Obesity,7.0,No,8.0,39.5
+R1110,80,Male,Westmead,Not Recorded,11.0,No,6.0,24.6
+R1111,69,Male,Auburn,Obesity,6.0,Yes,7.0,21.4
+R1112,39,Male,Penrith,Hypertension,6.0,No,5.0,24.8
+R1113,67,Male,Campbelltown,Not Recorded,11.0,No,2.0,20.6
+R1114,76,Male,Liverpool,Obesity,11.0,Yes,5.0,22.4
+R1115,80,Male,Penrith,Not Recorded,9.0,Yes,9.0,38.0
+R1116,55,Male,Auburn,Obesity,12.0,Yes,9.0,18.3
+R1117,25,Male,Campbelltown,Not Recorded,8.0,No,3.0,40.8
+R1118,25,Male,Fairfield,Not Recorded,9.0,No,9.0,17.6
+R1119,25,Male,Penrith,Not Recorded,8.0,No,5.0,27.5
+R1120,51,Male,Parramatta,Mental Health,6.0,No,2.0,17.7
+R1121,85,Male,Blacktown,Not Recorded,6.0,No,3.0,44.4
+R1122,83,Male,Mount Druitt,Not Recorded,6.0,No,9.0,40.9
+R1123,51,Male,Blacktown,Mental Health,2.0,,1.0,44.4
+R1124,26,Male,Fairfield,Mental Health,6.0,No,6.0,21.5
+R1125,48,Male,Blacktown,Not Recorded,9.0,Yes,2.0,17.0
+R1126,49,Male,Campbelltown,Diabetes,0.0,No,9.0,41.0
+R1127,23,Male,Parramatta,Asthma,11.0,Yes,10.0,39.7
+R1128,71,Male,Auburn,Hypertension,8.0,No,5.0,29.85
+R1129,84,Male,Campbelltown,Hypertension,6.0,Yes,6.0,35.5
+R1130,51,Male,Liverpool,Not Recorded,4.0,No,9.0,40.6
+R1131,58,Male,Merrylands,Hypertension,0.0,Yes,7.0,19.9
+R1132,68,Male,Auburn,Asthma,7.0,Yes,4.0,29.85
+R1133,56,Male,Mount Druitt,Mental Health,6.0,Yes,10.0,32.2
+R1134,27,Male,Fairfield,Asthma,0.0,No,2.0,37.9
+R1135,51,Male,Auburn,Obesity,3.0,Yes,5.0,31.5
+R1136,30,Male,Westmead,Asthma,7.0,No,8.0,25.3
+R1137,51,Male,Auburn,Not Recorded,6.0,No,1.0,43.1
+R1138,51,Male,Campbelltown,Asthma,5.0,No,4.0,35.0
+R1139,62,Male,Westmead,Not Recorded,10.0,,3.0,26.2
+R1140,49,Male,Penrith,Not Recorded,8.0,,9.0,29.85
+R1141,38,Male,Blacktown,Obesity,6.0,Yes,4.0,29.85
+R1142,56,Male,Penrith,Not Recorded,5.0,Yes,10.0,35.1
+R1143,85,Male,Parramatta,Not Recorded,0.0,Yes,5.0,24.3
+R1144,51,Male,Liverpool,Obesity,2.0,Yes,9.0,21.6
+R1145,56,Male,Liverpool,Asthma,6.0,Yes,7.0,23.1
+R1146,31,Male,Auburn,Diabetes,10.0,Yes,7.0,29.8
+R1147,35,Male,Parramatta,Diabetes,6.0,,10.0,44.2
+R1148,31,Male,Liverpool,Hypertension,11.0,Yes,1.0,35.8
+R1149,37,Male,Merrylands,Mental Health,2.0,Yes,6.0,20.2
+R1150,44,Male,Mount Druitt,Asthma,3.0,Yes,7.0,31.7
+R1151,44,Male,Mount Druitt,Hypertension,11.0,,6.0,29.85
+R1152,51,Male,Mount Druitt,Diabetes,12.0,Yes,7.0,25.5
+R1153,50,Male,Merrylands,Not Recorded,5.0,Yes,7.0,33.0
+R1154,24,Male,Mount Druitt,Not Recorded,12.0,No,2.0,27.0
+R1155,51,Male,Penrith,Asthma,1.0,Yes,8.0,23.8
+R1156,53,Male,Penrith,Not Recorded,8.0,Yes,2.0,29.85
+R1157,51,Male,Westmead,Mental Health,5.0,No,6.0,38.6
+R1158,51,Male,Liverpool,Hypertension,2.0,,3.0,23.8
+R1159,74,Male,Penrith,Not Recorded,6.0,Yes,2.0,43.4
+R1160,72,Male,Fairfield,Hypertension,2.0,Yes,6.0,40.4
+R1161,32,Male,Mount Druitt,Asthma,6.0,,3.0,33.5
+R1162,51,Male,Auburn,Hypertension,5.0,Yes,8.0,38.7
+R1163,37,Male,Westmead,Not Recorded,9.0,No,9.0,38.3
+R1164,65,Male,Parramatta,Not Recorded,3.0,No,2.0,39.1
+R1165,36,Male,Mount Druitt,Hypertension,3.0,Yes,7.0,18.1
+R1166,23,Male,Campbelltown,Not Recorded,11.0,No,6.0,39.6
+R1167,23,Male,Campbelltown,Diabetes,3.0,,3.0,17.3
+R1168,44,Male,Mount Druitt,Asthma,6.0,Yes,6.0,30.8
+R1169,31,Male,Liverpool,Obesity,7.0,Yes,10.0,20.4
+R1170,70,Female,Parramatta,Asthma,1.0,Yes,3.0,25.9
+R1171,37,Female,Auburn,Asthma,7.0,,6.0,29.85
+R1172,48,Female,Parramatta,Diabetes,6.0,Yes,3.0,37.5
+R1173,40,Female,Liverpool,Hypertension,6.0,No,7.0,21.4
+R1174,21,Female,Mount Druitt,Obesity,3.0,No,7.0,29.85
+R1175,60,Female,Auburn,Obesity,1.0,Yes,9.0,25.5
+R1176,70,Female,Fairfield,Not Recorded,7.0,Yes,6.0,33.7
+R1177,49,Female,Campbelltown,Not Recorded,7.0,Yes,5.0,33.1
+R1178,31,Female,Penrith,Hypertension,2.0,Yes,9.0,33.3
+R1179,22,Female,Campbelltown,Hypertension,8.0,,3.0,30.2
+R1180,46,Female,Penrith,Not Recorded,5.0,Yes,4.0,44.0
+R1181,76,Female,Liverpool,Not Recorded,6.0,,8.0,32.4
+R1182,47,Female,Auburn,Asthma,4.0,No,10.0,38.2
+R1183,42,Female,Liverpool,Mental Health,12.0,Yes,6.0,37.9
+R1184,53,Female,Fairfield,Not Recorded,10.0,No,1.0,26.1
+R1185,53,Female,Blacktown,Diabetes,3.0,No,10.0,41.0
+R1186,83,Female,Campbelltown,Hypertension,12.0,No,1.0,31.4
+R1187,60,Female,Campbelltown,Asthma,4.0,Yes,9.0,35.7
+R1188,32,Female,Blacktown,Not Recorded,4.0,,3.0,36.6
+R1189,51,Female,Auburn,Obesity,2.0,Yes,7.0,18.2
+R1190,51,Female,Blacktown,Obesity,5.0,No,6.0,41.2
+R1191,51,Female,Blacktown,Not Recorded,11.0,Yes,9.0,44.1
+R1192,62,Female,Auburn,Asthma,5.0,Yes,10.0,38.9
+R1193,58,Female,Parramatta,Not Recorded,7.0,Yes,3.0,16.0
+R1194,83,Female,Mount Druitt,Obesity,10.0,Yes,5.0,29.85
+R1195,42,Female,Westmead,Asthma,10.0,No,6.0,37.1
+R1196,73,Female,Auburn,Diabetes,0.0,No,3.0,31.1
+R1197,51,Female,Fairfield,Not Recorded,1.0,No,8.0,29.85
+R1198,43,Female,Mount Druitt,Not Recorded,1.0,Yes,5.0,38.4
+R1199,26,Female,Penrith,Obesity,8.0,Yes,6.0,28.8
+R1200,60,Female,Auburn,Hypertension,9.0,,4.0,29.85
+R1201,33,Female,Blacktown,Diabetes,6.0,Yes,6.0,23.2
+R1202,56,Female,Blacktown,Mental Health,9.0,Yes,1.0,35.1
+R1203,70,Female,Merrylands,Mental Health,11.0,No,1.0,39.0
+R1204,55,Female,Auburn,Diabetes,10.0,Yes,1.0,43.1
+R1205,42,Female,Penrith,Mental Health,8.0,,8.0,38.3
+R1206,66,Female,Parramatta,Diabetes,0.0,Yes,7.0,34.2
+R1207,40,Female,Liverpool,Not Recorded,1.0,,10.0,18.4
+R1208,56,Female,Blacktown,Hypertension,2.0,Yes,10.0,40.2
+R1209,18,Female,Blacktown,Not Recorded,3.0,Yes,7.0,33.8
+R1210,44,Female,Parramatta,Obesity,2.0,Yes,6.0,16.3
+R1211,59,Female,Fairfield,Mental Health,11.0,Yes,3.0,41.3
+R1212,74,Female,Blacktown,Diabetes,6.0,Yes,5.0,32.7
+R1213,83,Female,Blacktown,Mental Health,7.0,Yes,3.0,19.0
+R1214,39,Female,Campbelltown,Diabetes,8.0,Yes,6.0,23.1
+R1215,54,Female,Fairfield,Hypertension,0.0,Yes,7.0,23.2
+R1216,60,Female,Westmead,Diabetes,1.0,Yes,1.0,39.3
+R1217,51,Female,Parramatta,Diabetes,4.0,Yes,9.0,26.7
+R1218,48,Female,Merrylands,Asthma,3.0,No,8.0,38.5
+R1219,46,Female,Liverpool,Hypertension,6.0,Yes,6.0,36.1
+R1220,36,Female,Parramatta,Diabetes,6.0,,2.0,44.5
+R1221,51,Female,Mount Druitt,Diabetes,2.0,,1.0,42.0
+R1222,78,Female,Liverpool,Asthma,11.0,Yes,9.0,39.8
+R1223,27,Female,Blacktown,Diabetes,2.0,No,6.0,27.4
+R1224,42,Female,Westmead,Asthma,3.0,No,10.0,19.1
+R1225,67,Female,Fairfield,Not Recorded,5.0,No,8.0,19.5
+R1226,49,Female,Penrith,Asthma,11.0,Yes,6.0,25.5
+R1227,18,Female,Blacktown,Asthma,0.0,,3.0,29.85
+R1228,31,Female,Mount Druitt,Mental Health,3.0,Yes,3.0,17.8
+R1229,46,Female,Auburn,Not Recorded,10.0,,10.0,39.6
+R1230,84,Female,Parramatta,Hypertension,7.0,No,6.0,43.3
+R1231,49,Female,Parramatta,Mental Health,11.0,No,7.0,21.0
+R1232,33,Female,Auburn,Asthma,2.0,Yes,10.0,24.6
+R1233,77,Female,Mount Druitt,Not Recorded,6.0,Yes,7.0,41.7
+R1234,58,Female,Liverpool,Mental Health,6.0,,9.0,26.0
+R1235,74,Female,Campbelltown,Not Recorded,0.0,Yes,1.0,38.6
+R1236,82,Female,Parramatta,Not Recorded,12.0,Yes,3.0,35.0
+R1237,75,Female,Merrylands,Obesity,6.0,No,7.0,40.3
+R1238,78,Female,Penrith,Mental Health,11.0,,10.0,29.85
+R1239,49,Female,Westmead,Mental Health,3.0,No,3.0,18.6
+R1240,53,Female,Auburn,Diabetes,0.0,Yes,4.0,25.9
+R1241,84,Female,Penrith,Asthma,6.0,No,3.0,40.5
+R1242,48,Female,Westmead,Asthma,10.0,No,6.0,20.0
+R1243,27,Female,Penrith,Not Recorded,7.0,,9.0,42.9
+R1244,48,Female,Westmead,Mental Health,6.0,Yes,5.0,37.1
+R1245,58,Female,Campbelltown,Mental Health,6.0,Yes,10.0,32.4
+R1246,28,Female,Fairfield,Obesity,6.0,Yes,3.0,43.9
+R1247,47,Female,Westmead,Asthma,11.0,Yes,2.0,17.4
+R1248,37,Female,Fairfield,Hypertension,7.0,No,7.0,29.9
+R1249,26,Female,Campbelltown,Obesity,7.0,Yes,1.0,25.2
+R1250,60,Female,Blacktown,Not Recorded,6.0,No,9.0,44.4
+R1251,71,Female,Westmead,Mental Health,11.0,Yes,3.0,28.6
+R1252,51,Female,Parramatta,Not Recorded,3.0,No,9.0,24.2
+R1253,20,Female,Auburn,Not Recorded,8.0,No,6.0,29.85
+R1254,66,Female,Blacktown,Obesity,7.0,No,4.0,24.5
+R1255,63,Female,Blacktown,Diabetes,6.0,No,5.0,29.85
+R1256,67,Female,Liverpool,Asthma,5.0,No,5.0,23.6
+R1257,71,Female,Merrylands,Hypertension,10.0,Yes,6.0,28.0
+R1258,46,Female,Campbelltown,Diabetes,8.0,No,8.0,22.8
+R1259,52,Female,Merrylands,Not Recorded,11.0,Yes,9.0,35.6
+R1260,21,Female,Campbelltown,Not Recorded,2.0,No,3.0,29.85
+R1261,69,Female,Blacktown,Not Recorded,10.0,No,5.0,37.1
+R1262,77,Female,Blacktown,Not Recorded,8.0,Yes,9.0,41.3
+R1263,21,Female,Campbelltown,Not Recorded,2.0,No,10.0,43.2
+R1264,21,Female,Blacktown,Diabetes,8.0,Yes,5.0,30.1
+R1265,51,Female,Campbelltown,Hypertension,2.0,Yes,7.0,29.85
+R1266,77,Female,Westmead,Diabetes,4.0,Yes,6.0,24.8
+R1267,51,Female,Merrylands,Obesity,3.0,No,8.0,25.3
+R1268,45,Female,Mount Druitt,Diabetes,3.0,No,9.0,39.8
+R1269,61,Female,Liverpool,Diabetes,8.0,No,9.0,16.8
+R1270,66,Female,Auburn,Hypertension,3.0,Yes,6.0,23.9
+R1271,71,Female,Fairfield,Obesity,10.0,Yes,8.0,21.1
+R1272,28,Female,Fairfield,Asthma,4.0,,2.0,27.2
+R1273,24,Female,Penrith,Hypertension,10.0,No,5.0,30.9
+R1274,62,Female,Parramatta,Hypertension,9.0,Yes,10.0,24.9
+R1275,26,Female,Merrylands,Not Recorded,7.0,Yes,5.0,39.9
+R1276,23,Female,Mount Druitt,Diabetes,10.0,Yes,10.0,24.7
+R1277,49,Female,Blacktown,Asthma,10.0,Yes,5.0,43.6
+R1278,20,Female,Merrylands,Mental Health,0.0,Yes,6.0,36.9
+R1279,48,Female,Fairfield,Asthma,6.0,No,10.0,32.6
+R1280,32,Female,Auburn,Obesity,8.0,,6.0,40.5
+R1281,45,Female,Liverpool,Diabetes,11.0,Yes,9.0,21.3
+R1282,50,Female,Westmead,Hypertension,11.0,Yes,6.0,33.0
+R1283,39,Female,Fairfield,Not Recorded,6.0,,10.0,29.85
+R1284,32,Female,Auburn,Obesity,4.0,No,6.0,20.0
+R1285,38,Female,Auburn,Mental Health,7.0,No,3.0,30.1
+R1286,31,Female,Penrith,Diabetes,6.0,Yes,3.0,20.6
+R1287,57,Female,Blacktown,Not Recorded,6.0,No,7.0,29.85
+R1288,66,Female,Liverpool,Asthma,5.0,Yes,1.0,23.2
+R1289,43,Female,Westmead,Diabetes,9.0,Yes,1.0,24.4
+R1290,51,Female,Liverpool,Asthma,10.0,No,8.0,21.5
+R1291,49,Female,Mount Druitt,Not Recorded,2.0,No,10.0,19.6
+R1292,56,Female,Parramatta,Obesity,8.0,Yes,6.0,35.2
+R1293,33,Female,Parramatta,Not Recorded,7.0,No,5.0,20.4
+R1294,23,Female,Parramatta,Obesity,8.0,Yes,3.0,42.1
+R1295,72,Female,Liverpool,Diabetes,12.0,Yes,10.0,23.6
+R1296,26,Female,Liverpool,Asthma,4.0,No,6.0,22.0
+R1297,61,Female,Fairfield,Diabetes,6.0,Yes,10.0,20.3
+R1298,51,Female,Blacktown,Diabetes,1.0,Yes,8.0,24.6
+R1299,80,Female,Fairfield,Not Recorded,0.0,Yes,6.0,19.4
+R1300,64,Female,Parramatta,Not Recorded,10.0,No,8.0,23.8
+R1301,76,Female,Blacktown,Asthma,6.0,No,5.0,36.0
+R1302,73,Female,Fairfield,Obesity,2.0,Yes,1.0,40.5
+R1303,84,Female,Blacktown,Mental Health,9.0,,10.0,26.4
+R1304,52,Female,Parramatta,Obesity,2.0,No,2.0,28.8
+R1305,79,Female,Blacktown,Asthma,6.0,,10.0,22.5
+R1306,52,Female,Westmead,Obesity,1.0,No,4.0,35.2
+R1307,49,Female,Mount Druitt,Mental Health,9.0,Yes,6.0,30.7
+R1308,29,Female,Fairfield,Hypertension,6.0,No,6.0,17.5
+R1309,75,Female,Auburn,Not Recorded,3.0,Yes,10.0,40.8
+R1310,77,Female,Fairfield,Not Recorded,0.0,Yes,1.0,16.0
+R1311,66,Female,Blacktown,Mental Health,8.0,Yes,8.0,26.5
+R1312,81,Female,Parramatta,Not Recorded,12.0,Yes,6.0,19.3
+R1313,41,Female,Auburn,Not Recorded,10.0,Yes,6.0,17.3
+R1314,63,Female,Penrith,Obesity,6.0,Yes,4.0,43.0
+R1315,61,Female,Mount Druitt,Hypertension,1.0,No,6.0,35.5
+R1316,53,Female,Blacktown,Not Recorded,9.0,Yes,8.0,29.85
+R1317,84,Female,Parramatta,Not Recorded,7.0,Yes,3.0,21.0
+R1318,28,Female,Penrith,Not Recorded,9.0,Yes,7.0,33.7
+R1319,70,Female,Auburn,Asthma,7.0,No,10.0,37.7
+R1320,48,Female,Merrylands,Mental Health,11.0,,4.0,34.1
+R1321,80,Female,Merrylands,Obesity,11.0,,3.0,36.1
+R1322,20,Female,Westmead,Asthma,9.0,Yes,7.0,41.9
+R1323,51,Female,Liverpool,Not Recorded,8.0,Yes,6.0,35.4
+R1324,49,Female,Auburn,Hypertension,10.0,Yes,1.0,24.6
+R1325,65,Female,Liverpool,Not Recorded,1.0,Yes,9.0,37.5
+R1326,85,Female,Liverpool,Mental Health,12.0,,1.0,27.2
+R1327,60,Female,Westmead,Diabetes,6.0,Yes,8.0,42.4
+R1328,76,Female,Westmead,Mental Health,3.0,,5.0,44.5
+R1329,50,Female,Blacktown,Hypertension,1.0,No,6.0,23.7
+R1330,42,Female,Penrith,Asthma,6.0,No,3.0,29.85
+R1331,41,Female,Westmead,Obesity,10.0,Yes,10.0,18.1
+R1332,79,Female,Westmead,Hypertension,12.0,Yes,9.0,18.7
+R1333,85,Female,Auburn,Obesity,5.0,Yes,10.0,44.9
+R1334,30,Female,Parramatta,Not Recorded,3.0,,10.0,17.2
+R1335,55,Female,Westmead,Diabetes,8.0,,9.0,26.9
+R1336,40,Female,Liverpool,Diabetes,10.0,No,2.0,20.9
+R1337,34,Female,Liverpool,Obesity,6.0,,4.0,28.3
+R1338,24,Female,Blacktown,Obesity,11.0,No,2.0,20.5
+R1339,34,Female,Fairfield,Diabetes,0.0,No,9.0,29.85
+R1340,80,Female,Auburn,Not Recorded,10.0,No,1.0,19.4
+R1341,19,Female,Parramatta,Mental Health,6.0,,2.0,30.6
+R1342,78,Female,Merrylands,Asthma,4.0,No,1.0,31.5
+R1343,61,Female,Penrith,Mental Health,10.0,No,6.0,16.3
+R1344,24,Female,Liverpool,Diabetes,6.0,Yes,9.0,24.8
+R1345,79,Female,Westmead,Obesity,2.0,No,10.0,21.6
+R1346,26,Female,Penrith,Mental Health,12.0,Yes,9.0,29.85
+R1347,27,Female,Blacktown,Hypertension,7.0,Yes,4.0,34.0
+R1348,24,Female,Auburn,Not Recorded,10.0,Yes,3.0,26.6
+R1349,56,Female,Westmead,Hypertension,6.0,No,7.0,26.4
+R1350,51,Female,Westmead,Not Recorded,12.0,Yes,2.0,33.6
+R1351,71,Female,Merrylands,Hypertension,3.0,Yes,2.0,41.9
+R1352,46,Female,Liverpool,Mental Health,12.0,Yes,1.0,31.8
+R1353,66,Female,Liverpool,Hypertension,3.0,Yes,5.0,30.5
+R1354,74,Female,Blacktown,Mental Health,6.0,No,10.0,38.0
+R1355,72,Female,Penrith,Hypertension,9.0,,3.0,30.0
+R1356,25,Female,Westmead,Not Recorded,3.0,Yes,4.0,29.85
+R1357,30,Female,Auburn,Asthma,7.0,Yes,6.0,19.0
+R1358,44,Other,Liverpool,Asthma,4.0,Yes,3.0,27.0
+R1359,51,Other,Campbelltown,Diabetes,6.0,No,6.0,26.0
+R1360,38,Other,Fairfield,Diabetes,2.0,No,2.0,24.1
+R1361,27,Other,Penrith,Asthma,1.0,,6.0,30.0
+R1362,70,Other,Fairfield,Mental Health,6.0,Yes,3.0,20.7
+R1363,78,Other,Liverpool,Not Recorded,0.0,No,3.0,27.8
+R1364,47,Other,Campbelltown,Obesity,4.0,Yes,10.0,41.2
+R1365,54,Other,Penrith,Not Recorded,12.0,Yes,3.0,30.8
+R1366,76,Other,Penrith,Asthma,9.0,Yes,7.0,19.1
+R1367,51,Other,Auburn,Mental Health,2.0,Yes,8.0,33.4
+R1368,51,Other,Liverpool,Diabetes,10.0,No,9.0,42.0
+R1369,43,Other,Mount Druitt,Asthma,11.0,Yes,8.0,27.1
+R1370,46,Prefer not to say,Campbelltown,Obesity,6.0,No,4.0,18.4
+R1371,52,Prefer not to say,Campbelltown,Not Recorded,0.0,,1.0,19.4
+R1372,27,Prefer not to say,Parramatta,Hypertension,5.0,No,3.0,33.0
+R1373,51,Prefer not to say,Merrylands,Not Recorded,9.0,Yes,7.0,28.0
+R1374,54,Prefer not to say,Liverpool,Asthma,7.0,Yes,10.0,36.5
+R1375,77,Prefer not to say,Penrith,Obesity,3.0,No,3.0,30.7
+R1376,69,Prefer not to say,Westmead,Mental Health,11.0,Yes,1.0,39.9
+R1377,82,Prefer not to say,Fairfield,Not Recorded,4.0,No,10.0,29.85
+R1378,74,Prefer not to say,Mount Druitt,Not Recorded,8.0,Yes,10.0,29.85
+R1379,51,Prefer not to say,Penrith,Not Recorded,6.0,,9.0,17.0
+R1380,51,Male,Campbelltown,Obesity,2.0,,6.0,16.0
+R1381,59,Male,Penrith,Not Recorded,6.0,Yes,7.0,31.0
+R1382,21,Male,Blacktown,Mental Health,8.0,Yes,5.0,43.9
+R1383,51,Male,Fairfield,Mental Health,6.0,No,2.0,30.6
+R1384,20,Male,Westmead,Mental Health,8.0,Yes,8.0,32.3
+R1385,52,Male,Auburn,Not Recorded,9.0,Yes,5.0,29.85
+R1386,40,Male,Auburn,Hypertension,6.0,Yes,1.0,23.6
+R1387,74,Male,Merrylands,Not Recorded,5.0,Yes,3.0,26.3
+R1388,41,Male,Campbelltown,Obesity,3.0,No,4.0,41.3
+R1389,73,Male,Auburn,Hypertension,5.0,No,2.0,35.6
+R1390,80,Male,Fairfield,Mental Health,7.0,Yes,8.0,41.5
+R1391,78,Male,Campbelltown,Not Recorded,12.0,Yes,4.0,19.7
+R1392,60,Male,Liverpool,Not Recorded,0.0,Yes,3.0,19.5
+R1393,31,Male,Liverpool,Obesity,6.0,,10.0,26.5
+R1394,60,Male,Merrylands,Asthma,7.0,Yes,3.0,22.1
+R1395,81,Male,Westmead,Not Recorded,2.0,Yes,10.0,39.6
+R1396,69,Male,Merrylands,Mental Health,6.0,No,3.0,16.3
+R1397,22,Male,Mount Druitt,Obesity,11.0,Yes,5.0,40.9
+R1398,58,Male,Parramatta,Obesity,3.0,Yes,2.0,25.7
+R1399,32,Male,Westmead,Mental Health,4.0,Yes,6.0,41.2
+R1400,69,Male,Campbelltown,Mental Health,8.0,No,5.0,35.5
+R1401,18,Male,Fairfield,Not Recorded,6.0,Yes,3.0,34.6
+R1402,77,Male,Westmead,Mental Health,1.0,Yes,4.0,34.9
+R1403,42,Male,Merrylands,Not Recorded,7.0,Yes,9.0,28.0
+R1404,81,Male,Penrith,Hypertension,10.0,Yes,2.0,27.5
+R1405,24,Male,Blacktown,Not Recorded,8.0,Yes,6.0,38.2
+R1406,34,Male,Blacktown,Not Recorded,1.0,,7.0,23.2
+R1407,74,Male,Merrylands,Hypertension,2.0,Yes,6.0,42.5
+R1408,80,Male,Fairfield,Mental Health,8.0,No,9.0,33.3
+R1409,48,Male,Campbelltown,Obesity,4.0,Yes,4.0,28.8
+R1410,57,Female,Westmead,Hypertension,0.0,Yes,3.0,29.6
+R1411,70,Female,Parramatta,Not Recorded,7.0,Yes,6.0,24.5
+R1412,51,Female,Auburn,Mental Health,6.0,Yes,4.0,37.4
+R1413,32,Female,Mount Druitt,Hypertension,6.0,,10.0,35.9
+R1414,33,Female,Merrylands,Mental Health,6.0,No,3.0,19.2
+R1415,37,Female,Fairfield,Asthma,7.0,No,3.0,29.85
+R1416,55,Female,Liverpool,Not Recorded,4.0,Yes,8.0,22.8
+R1417,52,Female,Penrith,Not Recorded,6.0,Yes,8.0,29.4
+R1418,79,Female,Parramatta,Hypertension,6.0,No,8.0,42.0
+R1419,49,Female,Merrylands,Diabetes,12.0,,8.0,44.8
+R1420,36,Female,Auburn,Diabetes,3.0,No,5.0,20.6
+R1421,83,Female,Parramatta,Mental Health,4.0,No,4.0,17.5
+R1422,35,Female,Auburn,Hypertension,5.0,Yes,5.0,27.5
+R1423,53,Female,Auburn,Not Recorded,6.0,,10.0,38.4
+R1424,71,Female,Auburn,Diabetes,5.0,,6.0,36.3
+R1425,82,Female,Blacktown,Hypertension,8.0,,8.0,16.6
+R1426,18,Female,Mount Druitt,Hypertension,0.0,No,9.0,36.2
+R1427,56,Female,Auburn,Mental Health,11.0,No,10.0,32.1
+R1428,80,Female,Blacktown,Not Recorded,4.0,Yes,1.0,30.7
+R1429,75,Female,Penrith,Mental Health,12.0,Yes,2.0,31.6
+R1430,62,Female,Mount Druitt,Obesity,8.0,No,6.0,25.3
+R1431,66,Female,Blacktown,Diabetes,6.0,No,1.0,30.1
+R1432,59,Female,Blacktown,Not Recorded,6.0,,10.0,23.4
+R1433,48,Female,Westmead,Obesity,6.0,No,2.0,34.5
+R1434,47,Female,Westmead,Not Recorded,12.0,,6.0,31.3
+R1435,70,Female,Blacktown,Diabetes,8.0,Yes,4.0,21.5
+R1436,51,Female,Liverpool,Mental Health,2.0,Yes,7.0,38.2
+R1437,66,Female,Campbelltown,Not Recorded,6.0,Yes,3.0,30.6
+R1438,37,Female,Penrith,Mental Health,5.0,Yes,6.0,28.0
+R1439,22,Female,Mount Druitt,Asthma,9.0,Yes,9.0,23.4
+R1440,60,,Fairfield,Not Recorded,6.0,Yes,10.0,29.85
+R1441,74,,Penrith,Asthma,6.0,No,6.0,29.85
+R1442,51,,Merrylands,Mental Health,9.0,No,8.0,20.0
+R1443,19,,Westmead,Hypertension,12.0,Yes,7.0,22.3
+R1444,70,,Blacktown,Not Recorded,11.0,,2.0,24.7
+R1445,37,,Campbelltown,Diabetes,5.0,Yes,7.0,41.2
+R1446,51,,Auburn,Mental Health,10.0,,5.0,25.3
+R1447,51,,Campbelltown,Mental Health,2.0,Yes,7.0,37.8
+R1448,68,,Campbelltown,Hypertension,12.0,No,6.0,29.85
+R1449,60,,Campbelltown,Mental Health,1.0,No,3.0,29.9
+R1450,66,Unknown,Auburn,Obesity,8.0,Yes,9.0,18.1
+R1451,80,Unknown,Mount Druitt,Mental Health,10.0,No,6.0,26.0
+R1452,22,Unknown,Parramatta,Hypertension,9.0,No,8.0,29.85
+R1453,48,Unknown,Auburn,Asthma,11.0,Yes,1.0,34.0
+R1454,54,Unknown,Penrith,Asthma,6.0,,5.0,16.7
+R1455,29,Unknown,Auburn,Hypertension,8.0,Yes,10.0,20.1
+R1456,30,Unknown,Parramatta,Obesity,4.0,No,4.0,33.9
+R1457,30,Unknown,Parramatta,Diabetes,6.0,,6.0,16.6
+R1458,56,Unknown,Mount Druitt,Not Recorded,11.0,Yes,8.0,31.4
+R1459,23,Unknown,Penrith,Not Recorded,11.0,Yes,6.0,24.8
+R1460,25,Unknown,Fairfield,Hypertension,6.0,,5.0,44.4
+R1461,65,Unknown,Liverpool,Diabetes,6.0,Yes,5.0,25.9
+R1462,49,Unknown,Mount Druitt,Diabetes,8.0,,4.0,32.6
+R1463,41,Unknown,Mount Druitt,Mental Health,8.0,No,3.0,35.8
+R1464,28,Unknown,Auburn,Asthma,8.0,No,3.0,32.4
+R1465,66,Unknown,Penrith,Mental Health,11.0,Yes,3.0,38.2
+R1466,48,Unknown,Mount Druitt,Asthma,10.0,,4.0,21.4
+R1467,36,Unknown,Campbelltown,Mental Health,3.0,Yes,1.0,36.0
+R1468,50,Unknown,Fairfield,Mental Health,10.0,Yes,7.0,20.0
+R1469,19,Unknown,Auburn,Not Recorded,0.0,Yes,4.0,44.7
+R1470,77,Unknown,Auburn,Not Recorded,7.0,Yes,6.0,41.7
+R1471,38,Unknown,Mount Druitt,Diabetes,6.0,,10.0,32.6
+R1472,51,Unknown,Liverpool,Obesity,8.0,Yes,1.0,23.1
+R1473,56,Unknown,Liverpool,Obesity,6.0,No,1.0,28.7
+R1474,72,Unknown,Merrylands,Asthma,6.0,Yes,1.0,42.2
+R1475,76,Unknown,Fairfield,Not Recorded,8.0,Yes,10.0,36.2
+R1476,43,Unknown,Penrith,Asthma,2.0,No,4.0,18.6
+R1477,79,Unknown,Westmead,Obesity,11.0,,2.0,34.4
+R1478,66,Unknown,Blacktown,Not Recorded,8.0,Yes,7.0,17.3
+R1479,55,Unknown,Penrith,Mental Health,2.0,No,3.0,17.5
+R1480,55,Unknown,Merrylands,Not Recorded,2.0,Yes,4.0,29.85
+R1481,51,Unknown,Merrylands,Not Recorded,7.0,Yes,10.0,22.9
+R1482,68,Unknown,Campbelltown,Not Recorded,1.0,Yes,4.0,24.1
+R1483,24,Unknown,Liverpool,Hypertension,6.0,No,6.0,20.2
+R1484,81,Unknown,Parramatta,Mental Health,1.0,Yes,3.0,24.2
+R1485,54,Unknown,Campbelltown,Mental Health,7.0,,1.0,29.85
+R1486,47,Unknown,Merrylands,Not Recorded,12.0,No,2.0,19.9
+R1487,63,Unknown,Merrylands,Not Recorded,11.0,No,2.0,44.4
+R1488,42,Unknown,Liverpool,Not Recorded,9.0,,10.0,23.5
+R1489,35,Unknown,Campbelltown,Asthma,9.0,Yes,8.0,21.2
+R1490,23,Unknown,Campbelltown,Asthma,0.0,Yes,6.0,19.4
+R1491,74,Unknown,Auburn,Not Recorded,5.0,Yes,4.0,29.85
+R1492,51,Unknown,Auburn,Asthma,4.0,Yes,6.0,19.3
+R1493,34,Unknown,Westmead,Obesity,0.0,No,6.0,29.9
+R1494,51,Unknown,Fairfield,Obesity,2.0,,9.0,29.4
+R1495,71,Unknown,Mount Druitt,Diabetes,4.0,Yes,6.0,16.5
+R1496,34,Unknown,Campbelltown,Asthma,6.0,No,1.0,26.9
+R1497,64,Unknown,Liverpool,Mental Health,2.0,Yes,5.0,25.1
+R1498,52,Unknown,Parramatta,Diabetes,3.0,Yes,5.0,24.8
+R1499,50,Unknown,Blacktown,Diabetes,1.0,No,8.0,20.5
